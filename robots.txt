@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.dbnattorneys.co.zw/sitemap.xml

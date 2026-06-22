@@ -1,0 +1,95 @@
+<meta charset="utf-8">
+<title>Contact — Dube-Banda Nzarayapenga & Partners</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Contact Dube-Banda Nzarayapenga & Partners. Offices in Harare (Mount Pleasant) and Bulawayo (Astra Complex). admin@dbnattorneys.co.zw, +263 4 335995.">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/app.css">
+
+<div class="pre"><div class="pmark"><span class="ch">D</span><span class="ch">B</span><span class="ch dot">N</span><span class="pbar"></span></div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mono-mark">dbn</span><span><b>Dube-Banda Nzarayapenga</b><span>& Partners · Est. 2001</span></span></a>
+    <nav class="navlinks">
+      <a href="practice-areas.html">Practice Areas<span class="u"></span></a>
+      <a href="mining-law.html">Mining Law<span class="u"></span></a>
+      <a href="our-people.html">Our People<span class="u"></span></a>
+      <a href="insights.html">Insights<span class="u"></span></a>
+      <a href="contact.html" class="active">Contact<span class="u"></span></a>
+    </nav>
+    <a class="nav-cta" href="contact.html">Talk to us</a>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- hero variant: monumental TALK over duotone city -->
+<section class="hero" style="min-height:62vh">
+  <div class="hero-media"><img src="assets/img/contact-map-bg.webp" alt="City streets" style="opacity:.32"></div>
+  <div class="hero-inner wrap" style="padding-bottom:clamp(30px,5vw,56px)">
+    <p class="eyebrow" data-reveal style="text-align:left">Contact</p>
+    <h1 class="word" data-reveal data-reveal-delay="60" style="font-size:clamp(52px,14vw,200px);margin-top:8px">Talk to us</h1>
+  </div>
+</section>
+
+<!-- offices -->
+<section class="sec sec-dark sec-pure">
+  <div class="wrap">
+    <div class="offices" data-reveal>
+      <div class="office reg on-dark">
+        <div class="oh">Harare</div>
+        <div class="od"><b>19 Windsor Close</b><br>Mount Pleasant, Harare, Zimbabwe<br><br><b>Tel</b> +263 4 335995 · 339350<br><b>Fax</b> +263 4 302540</div>
+      </div>
+      <div class="office reg on-dark">
+        <div class="oh">Bulawayo</div>
+        <div class="od"><b>2nd Floor, Astra Complex</b><br>106 Herbert Chitepo Street, Bulawayo, Zimbabwe<br><br><b>Tel</b> +263 9 880749-50 · 61606-8<br><b>Fax</b> +263 9 60820</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:36px;flex-wrap:wrap;margin-top:36px" data-reveal>
+      <div><div class="mono" style="color:var(--muted)">General</div><a class="link-cta" href="mailto:admin@dbnattorneys.co.zw" style="margin-top:6px">admin@dbnattorneys.co.zw</a></div>
+      <div><div class="mono" style="color:var(--muted)">Managing Partner</div><a class="link-cta" href="mailto:mnz@dbnattorneys.co.zw" style="margin-top:6px">mnz@dbnattorneys.co.zw</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- form -->
+<section class="sec sec-dark">
+  <div class="wrap" style="display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,80px);align-items:start">
+    <div data-reveal>
+      <p class="eyebrow" style="text-align:left">Send us a message</p>
+      <h2 style="font-size:clamp(26px,3.4vw,44px);margin-top:12px">Tell us about the matter.</h2>
+      <p style="color:var(--muted);line-height:1.7;margin-top:18px;max-width:40ch">We will route your message to the right partner and reply with a clear next step. For mining or investment matters, the <a class="link-cta" href="mining-law.html#navigator" style="display:inline">Law Navigator</a> can map your route first.</p>
+    </div>
+    <form class="form" data-reveal data-reveal-delay="100" id="contactForm" novalidate>
+      <div class="field"><label for="nm">Name</label><input id="nm" name="name" type="text" required autocomplete="name"></div>
+      <div class="field"><label for="em">Email</label><input id="em" name="email" type="email" required autocomplete="email"></div>
+      <div class="field"><label for="sub">Matter / practice area</label><input id="sub" name="subject" type="text" placeholder="e.g. Mining investment, Labour dispute"></div>
+      <div class="field"><label for="msg">Message</label><textarea id="msg" name="message" rows="4" required></textarea></div>
+      <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap"><button class="btn btn-gold" type="submit">Send message <span class="arr">→</span></button><span id="formStatus" class="mono" style="color:var(--accent)"></span></div>
+    </form>
+  </div>
+</section>
+
+<div data-include="footer"></div>
+<button class="totop" aria-label="Back to top">↑</button>
+<script src="assets/lib/gsap.min.js"></script>
+<script src="assets/lib/ScrollTrigger.min.js"></script>
+<script src="assets/lib/lenis.min.js"></script>
+<script src="assets/js/footer.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+(function(){
+  var f=document.getElementById('contactForm'),st=document.getElementById('formStatus');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nm=f.name.value.trim(),em=f.email.value.trim(),msg=f.message.value.trim();
+    var emailOk=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em);
+    if(!nm||!emailOk||!msg){ st.style.color='#ff8a8a'; st.textContent=!nm?'Please add your name':(!emailOk?'Please add a valid email':'Please add a message'); return; }
+    var subj=encodeURIComponent('Website enquiry: '+(f.subject.value.trim()||'General')+' — '+nm);
+    var body=encodeURIComponent('Name: '+nm+'\nEmail: '+em+'\nMatter: '+(f.subject.value.trim()||'General')+'\n\n'+msg);
+    st.style.color='var(--accent)'; st.textContent='Opening your email client…';
+    window.location.href='mailto:admin@dbnattorneys.co.zw?subject='+subj+'&body='+body;
+    setTimeout(function(){ st.textContent='Thank you. We will reply shortly.'; f.reset(); },1200);
+  });
+})();
+</script>
